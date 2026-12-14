@@ -113,6 +113,7 @@ in
       self.emacs
       self.expect
       self.ffmpeg
+      self.find-cursor # highlight the mouse pointer (i3: Super+m)
       self.flameshot
       self.gcc
       self.git
