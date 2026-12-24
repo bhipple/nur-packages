@@ -57,6 +57,7 @@ in
       self.google-chrome
       self.htop
       self.hwinfo
+      self.inconsolata
       self.jq
       self.killall # used by i3
       self.librewolf
