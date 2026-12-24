@@ -73,6 +73,7 @@ in
       self.tmuxPlugins.yank
       self.tree
       self.unzip
+      self.watchman
       self.wget
       self.xev
       self.xeyes
@@ -81,20 +82,6 @@ in
       self.zoxide
       self.zsh
     ] ++ builtins.filter self.lib.attrsets.isDerivation (builtins.attrValues self.nerd-fonts);
-  };
-
-  # Packages pulled from nixos-unstable
-  unstableEnv = super.buildEnv {
-    name = "unstableEnv";
-    paths = [
-      self.claude-code
-      self.discord
-      self.freerdp
-      self.pi-coding-agent
-      self.signal-desktop
-      self.yt-dlp
-      self.zoom-us
-    ];
   };
 
   # For "permanent" systems
@@ -108,13 +95,16 @@ in
       self.bind
       self.bubblewrap
       self.chromedriver
+      self.claude-code
       self.direnv
+      self.discord
       self.dunst
       self.emacs
       self.expect
       self.ffmpeg
       self.find-cursor # highlight the mouse pointer (i3: Super+m)
       self.flameshot
+      self.freerdp
       self.gcc
       self.git
       self.git-lfs
@@ -136,15 +126,19 @@ in
       self.orca-slicer
       self.pavucontrol
       self.pdsh
+      self.pi-coding-agent
       self.pulseaudioFull
       self.shellcheck
+      self.signal-desktop
       self.snixembed
       self.sshfs
       self.vlc
       self.xclip
       self.xdotool
       self.xsel
+      self.yt-dlp
       self.zlib
+      self.zoom-us
     ];
   };
 }
